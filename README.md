@@ -5,7 +5,7 @@
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?logo=powerbi&logoColor=black)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E)
 ![Status](https://img.shields.io/badge/Project-Completed-success)
-
+**Project Report:** [Download Detailed Analysis Report](PRDA01_Startup_Profit_Analysis_Report.docx)
 ## Project Overview
 
 This end-to-end data analytics project analyzes the financial performance of 50 startups across California, Florida and New York.
