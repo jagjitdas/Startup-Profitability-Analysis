@@ -192,6 +192,6 @@ The findings highlight the importance of spending efficiency and data-driven dec
 
 ## Author
 
-Jagjit Das
+Jagajit Das
 
 Data Analytics | Business Analytics | SQL | Python | Power BI
